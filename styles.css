@@ -84,12 +84,16 @@ a {
 /* Navbar */
 #navbar {
     position: fixed;
-    top: 0;
-    width: 100%;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 95%;
+    max-width: 1400px;
     z-index: 1000;
     transition: var(--transition);
     padding: 1.5rem 0;
     background: transparent;
+    border-radius: 50px;
 }
 
 #navbar.scrolled {
@@ -97,7 +101,7 @@ a {
     padding: 1rem 0;
     backdrop-filter: blur(10px);
     box-shadow: 0 2px 20px rgba(0,0,0,0.5);
-    border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+    border: 1px solid rgba(212, 175, 55, 0.1);
 }
 
 .nav-container {
